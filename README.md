@@ -13,7 +13,7 @@ CyberShield Hub.
 ## Built By
 James Godspower  
 CyberShield Hub Team  
-https://www.cybershieldhub.org
+https://www.cybersheildhub.org
 
 ## License
 Apache License 2.0
